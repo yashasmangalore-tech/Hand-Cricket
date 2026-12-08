@@ -1,10 +1,6 @@
 from pathlib import Path
 import cv2
 
-# Run this from your project folder.
-# It creates mirrored copies in a separate output folder, so originals
-# are preserved and rerunning the script will not recursively flip flips.
-
 SOURCE_DIR = Path("mydata")
 OUTPUT_DIR = Path("mydata_mirrored")
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".bmp", ".webp"}
