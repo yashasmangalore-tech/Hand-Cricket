@@ -1,22 +1,11 @@
-# convert_kaggle.py
-# Converts a Kaggle finger-counting dataset into the same format that
-# preprocessing.py produces: white hand on black, cropped, 64x64.
-#
-# Usage:
-#   python convert_kaggle.py <input_folder> <output_folder>
-#
-# The label comes from the name of the folder an image is in (0, 1, ... 6).
-# If an image is not inside a numbered folder, the label is read from the
-# filename instead (the digit just before L or R, e.g. "abc123_5L.png").
-# Class 6 is the "no hand" class in this dataset.
-
+# Converts a Kaggle finger-counting dataset into one with the otsu mask used 
 import os
 import re
 import sys
 import cv2
 import numpy as np
 
-NUM_CLASSES = 7   # classes 0-5 = finger count, 6 = no hand
+NUM_CLASSES = 7 
 
 LABEL_PATTERN = re.compile(r"(\d)[LR]\.\w+$", re.IGNORECASE)
 IMAGE_EXTENSIONS = (".png", ".jpg", ".jpeg", ".bmp")
