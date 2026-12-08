@@ -1,0 +1,8 @@
+# Install PyTorch first with the command from https://pytorch.org
+# (pick the CUDA build that matches your GPU, or CPU only), then:
+
+mediapipe
+numpy
+opencv-contrib-python
+Pillow
+torch

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+venv_mp/
+.venv/
+env/
+
+# Datasets and your own webcam captures (large and personal)
+dataset/
+testset/
+archive/
+mydata/
+mydata_mirrored/
+mytest/
+
+# Downloaded by download_model.py
+hand_landmarker.task
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local scratch
+*.log
+*.tmp
