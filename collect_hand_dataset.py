@@ -1,17 +1,10 @@
 """
-Hand-cricket webcam dataset collector
--------------------------------------
-Save as collect_hand_dataset.py in your project folder.
-
 Controls:
   0-6 : Select the gesture/class label (must match your Kaggle folders)
   S   : Save the current processed hand crop to mydata/<class>/
   T   : Toggle saving to mytest/ (separate held-out examples)
   M   : Toggle experimental Otsu background mask
   Q   : Quit
-
-The saved images are grayscale 64x64 PNGs, compatible with the basic
-image format expected by train_torch_corrected.py.
 """
 
 import cv2
