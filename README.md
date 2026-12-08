@@ -97,7 +97,7 @@ What each mode is good and bad at:
 
 ## Training your own model
 
-The dataset is not in this repo. We used a Kaggle finger-counting image set (class folders `0` to `6`) plus our own webcam captures. [TODO: add the Kaggle dataset link and check its license.]
+The dataset is not in this repo. We used a Kaggle finger-counting image set (class folders `0` to `6`) plus our own webcam captures.
 
 Expected folders next to the scripts:
 
@@ -176,6 +176,10 @@ requirements.txt
 Python 3.12, PyTorch, OpenCV, MediaPipe, Tkinter and Pillow.
 
 Thanks to the people who published the Kaggle dataset we trained on, and to the MediaPipe team for the Hand Landmarker model.
+
+## Report
+
+[Project Report Link](SNS_proj_report.docx)
 
 ## Authors
 
