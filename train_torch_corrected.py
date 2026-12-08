@@ -1,30 +1,13 @@
-# train_torch.py
-# GPU-enabled training for the hand-gesture classifier.
-#
-# Expected folders:
-#   dataset/0 ... dataset/6 : Kaggle training images
-#   mydata/0 ... mydata/6   : your own training images (optional)
-#   mytest/0 ... mytest/6   : separately captured own-image validation set (optional)
-#   testset/0 ... testset/6 : Kaggle test images; used ONLY for final evaluation
-#
-# Important:
-# - If mytest/ exists and contains images, it is used for model selection.
-# - Otherwise, a stratified validation split is created from dataset/.
-# - testset/ is never used to select the best epoch.
-# - The best model weights are saved to finger_model.pt.
-
 import copy
 import math
 import os
 import random
 from pathlib import Path
-
 import cv2
 import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-
 from model_def import NUM_CLASSES, build_model
 
 
