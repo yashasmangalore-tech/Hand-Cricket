@@ -2,7 +2,6 @@
 # Shared model definition for train_torch.py and detect_torch.py.
 import torch.nn as nn
 
-# Classes 0-5 = finger count, 6 = no hand. Set to 6 to ignore the no-hand class.
 NUM_CLASSES = 7
 
 
