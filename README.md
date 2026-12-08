@@ -157,17 +157,17 @@ We spent a while on a skin-colour mask (keep only skin-coloured pixels, black ou
 ## Project layout
 
 ```
-hand_cricket_game.py        the game (Tkinter UI, game rules, CPU opponent)
-landmark_recognizer.py      MediaPipe landmarks -> class 0-6
-model_def.py                the CNN architecture
-train_torch_corrected.py    training script
-collect_hand_dataset.py     webcam capture tool for your own images
-mirror_training_images.py   adds mirrored copies of your own images
-test_landmarks.py           live viewer and tuner for the landmark recogniser
-test_webcam.py              live viewer for the CNN input and predictions
-download_model.py           downloads MediaPipe's hand_landmarker.task
-finger_model.pt             trained CNN weights
-hand_cricket_stadium_bg.png background image used by the game
+hand_cricket_game.py          the game (Tkinter UI, game rules, CPU opponent)
+landmark_recognizer.py        MediaPipe landmarks -> class 0-6
+model_def.py                  the CNN architecture
+train_torch_corrected.py      training script
+collect_hand_dataset.py       webcam capture tool for your own images
+mirror_training_images.py     adds mirrored copies of your own images
+test_landmarks.py             live viewer and tuner for the landmark recogniser
+test_webcam.py                live viewer for the CNN input and predictions
+download_model.py             downloads MediaPipe's hand_landmarker.task
+finger_model.pt               trained CNN weights
+hand_cricket_stadium_bg.png   background image used by the game
 requirements.txt
 ```
 
@@ -189,7 +189,7 @@ Riva Parekh
 
 Sidhanth Nittoor Karanth
 
-Adithya M L
+Aadithya M L
 
 ## License
 
