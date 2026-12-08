@@ -175,11 +175,17 @@ requirements.txt
 
 Python 3.12, PyTorch, OpenCV, MediaPipe, Tkinter and Pillow.
 
-Thanks to the people who published the Kaggle dataset we trained on, and to the MediaPipe team for the Hand Landmarker model. [TODO: add the dataset author and link.]
+Thanks to the people who published the Kaggle dataset we trained on, and to the MediaPipe team for the Hand Landmarker model.
 
 ## Authors
 
-[TODO: add your names.]
+Yashas Premanand M
+
+Riva Parekh
+
+Sidhanth Nittoor Karanth
+
+Adithya M L
 
 ## License
 
