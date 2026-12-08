@@ -1,8 +1,4 @@
-# Downloads MediaPipe's Hand Landmarker model (hand_landmarker.task) into the
-# current folder. Run it once after installing the requirements:
-#
-#   python download_model.py
-
+# Downloads MediaPipe's Hand Landmarker model
 import hashlib
 import sys
 import urllib.request
